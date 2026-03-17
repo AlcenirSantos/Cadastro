@@ -18,8 +18,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Teste.Data\Cadastro.Data.csproj" />
-    <ProjectReference Include="..\Teste.Domain\Cadastro.Domain.csproj" />
+    <ProjectReference Include="..\Cadastro.Data\Cadastro.Data.csproj" />
+    <ProjectReference Include="..\Cadastro.Domain\Cadastro.Domain.csproj" />
   </ItemGroup>
 
 </Project>

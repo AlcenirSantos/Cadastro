@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="Teste.API/Cadastro.API.csproj" />
-  <Project Path="Teste.Data/Cadastro.Data.csproj" />
-  <Project Path="Teste.Domain/Cadastro.Domain.csproj" />
+  <Project Path="Cadastro.API/Cadastro.API.csproj" />
+  <Project Path="Cadastro.Data/Cadastro.Data.csproj" />
+  <Project Path="Cadastro.Domain/Cadastro.Domain.csproj" />
 </Solution>
